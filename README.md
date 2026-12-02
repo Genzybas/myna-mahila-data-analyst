@@ -184,12 +184,7 @@ Tools used:
 - SQL for aggregation, joins, common table expressions, date-based analysis and window functions.
 
 The work also involved validating distinct-user and user-month metrics, reviewing join behaviour and separating data quality exceptions from the analytical dataset.
-
-## AI Usage Disclosure
-
-ChatGPT was used as an assistance tool for workflow planning, drafting and reviewing cleaning rules, developing and debugging formulas and SQL queries, and reviewing analytical outputs.
-
-Spreadsheet transformations, database operations, query execution and result validation were carried out as part of the practical assignment workflow. AI-assisted suggestions were checked against the supplied dataset and analytical results before inclusion.
+ommit
 
 ---
 
